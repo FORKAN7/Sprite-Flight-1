@@ -1,0 +1,4 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Label text="Score: 0" name="ScoreLabel" style="align-items: center; align-self: center; font-size: 25px; color: rgb(229, 229, 229); -unity-text-align: middle-center; height: 66px; -unity-font-style: bold; width: 100px;"/>
+    <ui:Label text="You Win!!" name="WinLabel" style="font-size: 30px; -unity-text-align: middle-center; color: rgb(255, 235, 4);"/>
+</ui:UXML>

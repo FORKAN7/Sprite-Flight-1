@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d763c4a03d366f44a9ad45eeeaf3f326
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - boosterFlame: {instanceID: 0}
+  - firePoint: {instanceID: 0}
+  - laserPrefab: {fileID: 7523259595931035606, guid: fa07ead1e0fd2f9409a5d0d7004d4bcf, type: 3}
+  - hitEffect: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
